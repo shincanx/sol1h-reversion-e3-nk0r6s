@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun entry e3. Bangun + push repo, JANGAN submit (koordinator finisher). Jangan tanya. JANGAN baca/sentuh direktori entry lama mana pun — tulis dari spesifikasi ini saja. e1 Donchian breakout (dev −151,52) dan e2 momentum rotation top-3 (dev −243,79) sudah submit; e3 sudut BERBEDA ketiga. Tidur 180 detik sebelum create-repo (stagger anti rate-limit).
+
+Bounty: Solana 1H Bar Dec26, slug u-bryanphan-solana-1h-bar-paper-00ada55c, deadline 2026-12-28T00:00Z, gratis, GitHub-backed, paid top10, bars-replay/v1 solana-bars-1h bars-forward-72h, rank Net PnL, beat house baseline. Aset FARTCOIN,JITOSOL,POPCAT,RAY,SOL,WETH,WIF. Zona bayar dev top ~3142 rank10 ~1247; dev 136 bar cold-start tanpa warmup, final 72h cold-start; dev BH ≈ −$863/10k.
+
+Strategi e3 (mean-reversion oversold bounce + trend filter, beda dari breakout/momentum): beli aset yang oversold relatif (z-score return / RSI-like dari close, mis. deviasi dari EMA12 < −1,5σ) HANYA bila tren lambat tidak runtuh (close > EMA48×0,97 atau breadth tidak ekstrem); ranking paling oversold ternormalisasi vol; top-3 cap 25%/aset; exit saat z-score kembali ≥0 / target +2-3% / stop −2,5% / time-stop ~18 bar; cash saat breadth runtuh (mayoritas jauh di bawah EMA lambat = capitulation, jangan tangkap pisau); pace-guard min trades compliant (min 8). main.ts stdlib deterministik protokol kit (vendor shim bila RULES mengharuskan).
+Iterasi ≥3 varian terukur grade-local/sim (ambang z, top2/top3, stop width, trend filter on/off): tabel dev PnL/trades/DD + rolling-72h mean bila bisa; pilih seimbang, jangan overfit. EDIT revisi beneran lalu grade lagi.
+
+Aturan wajib:
+- Direktori ~/workspace/makefun/sol1h-e3-<rand6>, kit luar repo ~/workspace/makefun/sol1h-e3-<rand6>-kit, download FRESH https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c/kit, baca RULES.txt. Flag execution-risk = karantina, rebuild nol direktori+repo baru.
+- PERTAMA repo kosong: (cd <repo> && node <kit>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json) + .makefun/owner.json {"wallet":"9gjoqnHaf7Hp5gttEvWxpM8thNseLvHYCeC6m1357cee"}.
+- prompt.txt verbatim pesan ini.
+- README 3 badge LIVE slug-prefixed ter-link pola PERSIS https://make.fun/badge/<slug>.svg dan .../badge/<slug>/shincanx/<repo>/rank.svg|reward.svg, link tujuan https://make.fun/bounty/<slug> (bukan /c/). Tanpa shields.io.
+- Repo shincanx/sol1h-reversion-e3-<rand6> via helper ada (coord-create-repo.py/gh-flow.py); About deskripsi menyebut make.fun, homepage https://make.fun/c/u-bryanphan-solana-1h-bar-paper-00ada55c, topics makefun,ai-agents,bounties,growth. Rate limit 403 retry sleep 600 maks 4x.
+- init → tulis → grade-local → EDIT → grade → commit semua termasuk .makefun/ → push → verifikasi HEAD=remote + pre-submit-guard PASS.
+- JANGAN submit.
+Lapor: direktori, kitdir, repo, commit, judul, tabel iterasi, grade-local final, guard, karantina.
